@@ -158,3 +158,6 @@ recs.richrelevance.com
 
 #MyQ app functionality
 telemetry.myq-cloud.com
+
+# Required for LG app to work
+lgapps.github.io
