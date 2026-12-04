@@ -13,8 +13,8 @@ ad.lgappstv.com
 ||cdpsvc.lgtvcommon.com^
 
 # LG AI/LLM services — retain only if these features are unwanted
-||ngfts.lge.com^
-||aic-ngfts.lge.com^
+#||ngfts.lge.com^
+#||aic-ngfts.lge.com^
 ||smartshare.lgtvsdp.com^
 
 # Proxy/VPN/bypass pages
