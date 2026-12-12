@@ -111,12 +111,6 @@ peso.dsp.youappi.com
 api.youngle.site
 tk.mosspf.net
 conviva.com
-megaphonetv.com
-themes.megaphonetv.com
-pageapi.megaphonetv.com
-media.megaphonetv.com
-nexus.megaphonetv.com
-nexus-static.megaphonetv.com
 mega.page
 cds.connatix.com	
 ||html-load.com^	
@@ -125,9 +119,9 @@ cds.connatix.com
 ||dancefloor.dev^
 ||usync.smartadhi.com^
 ||lottiefiles.com^
+||megaphonetv.com^
 
 # AI Girlfriend / Boyfriend / Companion
-||character.ai^
 ||c.ai^
 ||replika.ai^
 ||blush.ai^
@@ -243,6 +237,12 @@ top-nsfw-ai-chats-bots.pages.dev
 ||aeraonline.com^
 ||aigirls.vip^
 ||bestaigirlfriendhub.com^
+||agi1.app^
+||ai-chat-free.com^
+||aicompaniontoday.com^
+||aidreamcompanion.com^
+||isoulchat.com^
+||loveaisoul.com^
 
 # AI Adult / NSFW Chat
 ||spicychat.ai^
@@ -259,7 +259,6 @@ top-nsfw-ai-chats-bots.pages.dev
 ||soulgen.ai^
 ||nastia.ai^
 ||juicychat.ai^
-||dopple.ai^
 ||doppleganger.ai^
 ||herahaven.com^
 ||trynectar.ai^
