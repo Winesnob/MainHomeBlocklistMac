@@ -50,9 +50,8 @@ ad.lgappstv.com
 
 # myQNAPcloud
 # connector.myqnapcloud.com -HBS3 uses to connect other cloud devices
-
-# qvrcenter.myqnapcloud.io
 # notification.myqnapcloud.com
+qvrcenter.myqnapcloud.io #polls every 60s whether blocked or not
 q2.myqnapcloud.io #myQNAPcloud Storage
 qcenter-config-device.api.myqnapcloud.com #Centralized configuration
 qcenter-metrics-device.api.myqnapcloud.com #Centralized monitoring
