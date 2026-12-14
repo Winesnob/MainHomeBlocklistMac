@@ -50,40 +50,45 @@ ad.lgappstv.com
 
 # myQNAPcloud
 # connector.myqnapcloud.com -HBS3 uses to connect other cloud devices
+
+# qvrcenter.myqnapcloud.io
+# notification.myqnapcloud.com
+q2.myqnapcloud.io #myQNAPcloud Storage
+qcenter-config-device.api.myqnapcloud.com #Centralized configuration
+qcenter-metrics-device.api.myqnapcloud.com #Centralized monitoring
+qcenter-events-device.api.myqnapcloud.com #Centralized events
+qcenter-jobs-device.api.myqnapcloud.com #Centralized jobs
+storage.myqnapcloud.io # Cloud storage services
+org.myqnapcloud.io #Organization services
+hbc.myqnapcloud.io #Hybrid Backup Center
+analytics.myqnapcloud.io #Analytics
+qct.myqnapcloud.io # myQNAPcloud Link - Remote access
+quwan.api.myqnapcloud.com #QuWAN networking
+ifttt.myqnapcloud.io
+dauth.myqnapcloud.io #IFTTT authorization
+machomeserver.myqnapcloud.com
+
+# myQNAPcloud - Core services
 auth.myqnapcloud.io
 core2.myqnapcloud.io
 edge.myqnapcloud.io
-storage.myqnapcloud.io
-org.myqnapcloud.io
-analytics.myqnapcloud.io
+
+# QNAP China endpoints
 auth.api.myqnapcloud.cn
 core2.api.myqnapcloud.cn
 edge.api.myqnapcloud.cn
 storage.api.myqnapcloud.cn
 org.api.myqnapcloud.cn
 connector.myqnapcloud.cn
-q2.myqnapcloud.io
-qct.myqnapcloud.io
-qcenter-config-device.api.myqnapcloud.com
-qcenter-metrics-device.api.myqnapcloud.com
-qcenter-events-device.api.myqnapcloud.com
-qcenter-jobs-device.api.myqnapcloud.com
+ifttt.api.myqnapcloud.cn
+dauth.api.myqnapcloud.cn
 qcenter-config-device.api.myqnapcloud.cn
 qcenter-metrics-device.api.myqnapcloud.cn
 qcenter-events-device.api.myqnapcloud.cn
 qcenter-jobs-device.api.myqnapcloud.cn
-quwan.api.myqnapcloud.com
 quwan.api.myqnapcloud.cn
-hbc.myqnapcloud.io
-hbc.api.myqnapcloud.cn
-notification.myqnapcloud.com
 notification.myqnapcloud.cn
-ifttt.myqnapcloud.io
-dauth.myqnapcloud.io
-ifttt.api.myqnapcloud.cn
-dauth.api.myqnapcloud.cn
-machomeserver.myqnapcloud.com
-qvrcenter.myqnapcloud.io
+hbc.api.myqnapcloud.cn
 
 # ad block
 rtbc-ue1.doubleverify.com
