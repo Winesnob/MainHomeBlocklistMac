@@ -370,3 +370,10 @@ wafsearch.wiki
 ||observability.target.com^
 ||otlp-http-production.shopifysvc.com^
 
+# AliExpress marketplace
+||aliexpress.com^
+||aliexpress.us^
+||aliexpress.ru^
+
+# Alibaba tracking and telemetry
+||mmstat.com^
