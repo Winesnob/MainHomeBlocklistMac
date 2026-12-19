@@ -1,15 +1,8 @@
 # LG advertising and ACR providers
-||lgsmartad.com^
-||alphonso.tv^
-||smartclip.com^
-||smartclip.net^
 lgad.cjpowercast.com
 ad.lgappstv.com
 
 # LG telemetry, crash reporting and customer-data collection
-||rdx2.nextlgsdp.com^
-||rdl.lgtvcommon.com^
-||cdpbeacon.lgtvcommon.com^
 ||cdpsvc.lgtvcommon.com^
 
 # LG AI/LLM services — retain only if these features are unwanted
@@ -21,7 +14,6 @@ ad.lgappstv.com
 ||interstellar.network^
 ||ultraviolet.app^
 ||holyubofficial.net^
-||darkness-site.github.io^
 ||overunder2.b-cdn.net^
 ||rammerhead.us.to^
 ||r.weeb-central.site^
@@ -82,7 +74,6 @@ connector.myqnapcloud.cn
 ifttt.api.myqnapcloud.cn
 dauth.api.myqnapcloud.cn
 qcenter-config-device.api.myqnapcloud.cn
-qcenter-metrics-device.api.myqnapcloud.cn
 qcenter-events-device.api.myqnapcloud.cn
 qcenter-jobs-device.api.myqnapcloud.cn
 quwan.api.myqnapcloud.cn
@@ -90,31 +81,14 @@ notification.myqnapcloud.cn
 hbc.api.myqnapcloud.cn
 
 # ad block
-rtbc-ue1.doubleverify.com
 d2e2oszluhwxlw.cloudfront.net
 glitchtip.jgeek00.com
-bidder.doceree.com
 101.99.91.151
 101.99.94.173
 79.141.163.179
 111.90.146.237
-config.playwire.com
-valnet.sentinelpro.com
 d1voyiv1eh2vzr.cloudfront.net
-mediation.goog
 us.i.posthog.com
-pl-point.mtgglobals.com
-vg-aws-ad-mof-sdk-us-east-1a.mtgglobals.com
-analytics-tcp.mtgglobals.com
-ad-host-backup-america.oss-us-west-1.aliyuncs.com
-hb.mtgglobals.com
-api.dollphoin.site
-campaigns.dsp.youappi.com
-creatives.dsp.youappi.com
-peso.dsp.youappi.com
-api.youngle.site
-tk.mosspf.net
-conviva.com
 mega.page
 cds.connatix.com	
 ||html-load.com^	
@@ -140,11 +114,8 @@ cds.connatix.com
 ||nomi.ai^
 ||heynomi.com^
 ||muah.ai^
-||crushon.ai^
 ||janitorai.com^
 ||janitor.ai^
-||dreamgf.ai^
-||girlfriendgpt.com^
 ||girlfriendgpt.ai^
 ||aigirlfriend.com^
 ||aigirlfriend.ai^
@@ -153,12 +124,10 @@ cds.connatix.com
 ||virtualgf.com^
 ||virtualgirlfriend.app^
 ||virtualboyfriend.app^
-||lovescape.com^
 ||forevervoices.com^
 ||voice.ai^
 ||beyondaiporn.com^
 ||candy.ai^
-||swipey.ai^
 top-nsfw-ai-chats-bots.pages.dev
 ||girlfriendgpt.uk^
 ||theresanaiforthat.com^
@@ -166,7 +135,6 @@ top-nsfw-ai-chats-bots.pages.dev
 ||glambase.app^
 ||startuphub.ai^
 ||magi1.ai^
-||secrets.ai^
 ||dondi.ai^
 ||replika.com^
 ||moescape.ai^
@@ -183,13 +151,9 @@ top-nsfw-ai-chats-bots.pages.dev
 ||harpy.chat^
 ||flowgpt.com^
 ||artheart.ai^
-||mydreamcompanion.com^
-||lovix.ai^
 ||wildowl.ai^
 ||nectar.ai^
-||ourdream.ai^
 ||glambase.ai^
-||gptgirlfriend.online^
 ||gptgirlfriend.com^
 ||herahaven.ai^
 ||kupid.ai^
@@ -201,13 +165,8 @@ top-nsfw-ai-chats-bots.pages.dev
 ||sweetdram.ai^
 ||airi.moeru.ai^
 ||darlink.ai^
-||dreambf.ai^
-||ehentai.ai^
 ||ggptnetwork.com^
-||goloveai.com^
-||mylovely.ai^
 ||pleasur.ai^
-||xotic.ai^
 ||xtease.ai^
 ||yukiko.ai^
 ||jellyai.chat^
@@ -216,16 +175,10 @@ top-nsfw-ai-chats-bots.pages.dev
 ||onlychar.ai^
 ||vrim.ai^
 ||ivena.ai^
-||honeypot.com^
-||undressly.xme.bio^
 ||amoraai.live^
 ||funfun.ai^
-||heygf.ai^
-||aiangels.io^
-||sweetbun.ai^
 ||rpdate.com^
 ||polybuzz.ai^
-||cherrypop.ai^
 ||roleplaya.com^
 ||inamorai.com^
 ||deepmode-ai.com^
@@ -249,46 +202,29 @@ top-nsfw-ai-chats-bots.pages.dev
 ||loveaisoul.com^
 
 # AI Adult / NSFW Chat
-||spicychat.ai^
-||nsfwcharacter.ai^
 ||chatfai.com^
 ||chatfai.ai^
 ||venuschat.ai^
 ||venusai.chat^
-||seduced.ai^
 ||promptchan.ai^
 ||pephop.ai^
 ||botify.ai^
 ||soulfun.ai^
 ||soulgen.ai^
-||nastia.ai^
-||juicychat.ai^
 ||doppleganger.ai^
 ||herahaven.com^
-||trynectar.ai^
-||pornpen.art^
 ||pornpen.net^
-||ainudez.com^
-||pornhaven.ai^
-||ineedthis.ai^
 ||joyfun.ai^
 ||pixai.art^
 ||openart.ai^
 ||nightcafe.studio^
-||xnxx.com^
-||xvideos.com^
-||stinkramblemileage.com^
 ||cuhealthvoidsu.azurewebsites.net^
-||xvv1deos.com^
-||xnxx2.com^
-||txnhh.com^
 amp-xvideos-com.cdn.ampproject.org	
 thumb--cdn77-xvideos--cdn-com.cdn.ampproject.org	
 assets--o7-xvideos--cdn-com.cdn.ampproject.org	
 thumbs--gcore-xvideos--cdn-com.cdn.ampproject.org	
 xvideoindo.com
 ||camscue.com^
-||camwox.com^
 ||camscb.com^
 ||platscore.com^
 ||radaruni.com^
@@ -296,41 +232,29 @@ xvideoindo.com
 ||nsfwnerd.com^
 
 # AI Adult Image Generation
-||pornpen.ai^
 ||pornx.ai^
 ||pornjourney.ai^
-||sexy.ai^
 ||hentai.ai^
 ||waifuai.com^
 ||waifulabs.com^
 ||soulgen.net^
 ||deepnude.cc^
-||undress.app^
 ||undress.ai^
-||nudify.online^
 ||nudify.ai^
-||deepfakeporn.net^
-||deepfake.com^
-||undress.ws^
 ||pornmaker.ai^
 ||nudiva.ai^
-||nudeai.fun^
 ||createhottie.com^
 ||vibenude.ai^
 ||zencreator.pro^
-||clothoff.net^
 ||clothoff.info^
 ||nakedlyai.ai^
 ||ny-hip.com^
 ||deepnude.video^
 ||deepnude.art^
 ||nudify.me^
-||justsext.com^
 ||justsextyou.com^
 ||deepnude.us^
 ||deepnude-ai.com^
-||deep-nude.co^
-||undress.cc^
 ||nudify.art^
 ||sxxx.ai^
 ||amora.live^
@@ -339,7 +263,6 @@ xvideoindo.com
 ||playbun.online^
 ||nudie.app^
 ||clothless.app^
-||deepnude.ca^
 
 # AI Model Repositories / Image Generation Communities
 ||civitai.com^
