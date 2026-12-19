@@ -46,13 +46,11 @@ ad.lgappstv.com
 qvrcenter.myqnapcloud.io #polls every 60s whether blocked or not
 q2.myqnapcloud.io #myQNAPcloud Storage
 qcenter-config-device.api.myqnapcloud.com #Centralized configuration
-qcenter-metrics-device.api.myqnapcloud.com #Centralized monitoring
 qcenter-events-device.api.myqnapcloud.com #Centralized events
 qcenter-jobs-device.api.myqnapcloud.com #Centralized jobs
 storage.myqnapcloud.io # Cloud storage services
 org.myqnapcloud.io #Organization services
 hbc.myqnapcloud.io #Hybrid Backup Center
-analytics.myqnapcloud.io #Analytics
 qct.myqnapcloud.io # myQNAPcloud Link - Remote access
 quwan.api.myqnapcloud.com #QuWAN networking
 ifttt.myqnapcloud.io
@@ -79,14 +77,11 @@ qcenter-jobs-device.api.myqnapcloud.cn
 quwan.api.myqnapcloud.cn
 notification.myqnapcloud.cn
 hbc.api.myqnapcloud.cn
+qcenter-metrics-device.api.myqnapcloud.cn
 
 # ad block
 d2e2oszluhwxlw.cloudfront.net
 glitchtip.jgeek00.com
-101.99.91.151
-101.99.94.173
-79.141.163.179
-111.90.146.237
 d1voyiv1eh2vzr.cloudfront.net
 us.i.posthog.com
 mega.page
@@ -200,6 +195,18 @@ top-nsfw-ai-chats-bots.pages.dev
 ||aidreamcompanion.com^
 ||isoulchat.com^
 ||loveaisoul.com^
+||browserdreams.com^
+||buymechocolate.ai^
+||conspirazy.ai^
+||everlegend.ai^
+||hiwish.fyi^
+||noshame.ai^
+||nsp-roleplay.onrender.com^
+||ouba.art^
+||piscoworld.ai^
+||sloane.world^
+||your-bf.com^
+||your-gf.com^
 
 # AI Adult / NSFW Chat
 ||chatfai.com^
