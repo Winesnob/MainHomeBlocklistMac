@@ -173,3 +173,10 @@ rcg.conviva.com
 s0.2mdn.net
 sling-d.openx.net
 vid-io-iad.springserve.com
+
+# HUMAN Security / PerimeterX - Website validation and bot detection
+@@||perimeterx.net^
+@@||px-cloud.net^
+@@||px-cdn.net^
+@@||px-client.net^
+@@||pxchk.net^
