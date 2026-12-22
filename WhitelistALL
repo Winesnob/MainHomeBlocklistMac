@@ -174,12 +174,29 @@ s0.2mdn.net
 sling-d.openx.net
 vid-io-iad.springserve.com
 
-# HUMAN Security / PerimeterX - Website validation and bot detection
+# ==========================================
+# Website Security and Human Verification
+# ==========================================
+
+# HUMAN Security / PerimeterX
 @@||perimeterx.net^
 @@||px-cloud.net^
 @@||px-cdn.net^
 @@||px-client.net^
 @@||pxchk.net^
 
-# LexisNexis ThreatMetrix - Identity verification and fraud prevention
+# DataDome - Anti-bot validation
+@@||datadome.co^
+
+# hCaptcha - Human verification
+a.hcaptcha.com
+
+# ==========================================
+# Transaction Security and Fraud Prevention
+# ==========================================
+
+# LexisNexis ThreatMetrix
 @@||online-metrix.net^
+
+# Sift - Digital fraud prevention
+@@||siftscience.com^
